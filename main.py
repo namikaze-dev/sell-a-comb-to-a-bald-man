@@ -9,6 +9,8 @@ Rather than promising regrowth, it sells what a comb can still honestly
 do: part the wind like a gentleman and keep the shine perfectly groomed.
 The humour comes from treating a shiny bald head as something worth
 grooming, turning a useless product into a charming, self-aware offer.
+The two-dollar price keeps the joke grounded: a bargain for a comb
+nobody needs, sold with a straight face and a wink.
 """
 
 import os
