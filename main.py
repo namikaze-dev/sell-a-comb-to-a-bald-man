@@ -11,6 +11,9 @@ The humour comes from treating a shiny bald head as something worth
 grooming, turning a useless product into a charming, self-aware offer.
 The two-dollar price keeps the joke grounded: a bargain for a comb
 nobody needs, sold with a straight face and a wink.
+Two dollars is also the whole point of the deal — cheap enough that
+buying it feels like a joke you tell with your wallet, not a purchase
+you have to justify to anyone.
 """
 
 import os
